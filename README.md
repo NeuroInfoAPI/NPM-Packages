@@ -1,4 +1,4 @@
-# NeuroInfoAPI clients
+# NeuroInfoAPI clients (JS/TS runtime & browser)
 
 A comprehensive TypeScript/JavaScript client that provides full access to NeuroInfoAPI endpoints with proper type definitions.
 
