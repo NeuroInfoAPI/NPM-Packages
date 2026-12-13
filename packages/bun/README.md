@@ -123,8 +123,10 @@ All methods below return `Promise<ApiResult<T>>`:
 
 - `getCurrentStream()` — current Twitch stream state
 - `getScheduleLinkedStreams()` — Twitch channels watched right now because a schedule entry takes place on them (e.g. `(on secretneuroaccount)` or collab partners)
-- `getAllVods()` — all Twitch VODs
-- `getVod(id)` — a VOD by stream ID
+- `getStreamArchive(options?)` — archived streams, newest first, with their VOD data (`vod.isAvailable` tells whether the VOD is still on Twitch); page with `limit` and `before`
+- `getArchivedStream(by, id)` — an archived stream by its stream ID (`"streamId"`) or VOD ID (`"vodId"`)
+- `getAllVods()` — Twitch VODs that are still available (deprecated, use `getStreamArchive()`)
+- `getVod(id)` — a VOD by stream ID (deprecated, use `getArchivedStream("streamId", id)`)
 - `getSchedule(week, year?)` — schedule for a specific week and optional year
 - `getLatestSchedule()` — latest schedule
 - `getScheduleWeeks()` — available schedule weeks grouped by year
