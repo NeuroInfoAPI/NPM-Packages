@@ -1490,7 +1490,7 @@ export namespace Utils {
   }
 
   /** The channel is live. Narrows `stream` to the live data, e.g. for `scheduleTime` events or `getScheduleLinkedStreams()` entries. */
-  export function isLinkedStreamLive<T extends { stream: WsStreamOnlineData | WsStreamOfflineData }>(data: T): data is T & { stream: WsStreamOnlineData } {
+  export function isLinkedStreamLive<T extends { stream: WsStreamOnlineDataBase | WsStreamOfflineDataBase }>(data: T): data is T & { stream: WsStreamOnlineDataBase } {
     return data.stream.isLive;
   }
 }
