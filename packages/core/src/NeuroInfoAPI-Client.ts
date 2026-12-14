@@ -1628,6 +1628,7 @@ export interface ScheduleLinkedChannel {
   id: string;
   name: string;
   displayName: string;
+  profileImageUrl: string | null;
 }
 
 /**
